@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "openai": "^5.5.1"
+  },
+  "scripts": {
+    "start": "ts-node src/main.ts"
+  }
+}
